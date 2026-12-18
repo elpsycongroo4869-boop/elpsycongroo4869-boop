@@ -11,6 +11,7 @@
 
 | 项目 | 干嘛用的 | 特点 |
 |---|---|---|
+| [**jiuyin-zhenjing**（九阴真经 · AI 心法驭招）](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing) | 帮 AI 剥离语言降维陷阱、先定高标心法再挂专业招式的 5 步执行协议，让做产品的能力直接“变身” | Pure Skill · 心法驭招 |
 | [**xiaoling-ai-gear**（小绫 AI 换挡灯）](https://github.com/elpsycongroo4869-boop/xiaoling-ai-gear) | 一段 ~15 行纯文本规则，给 AI 加一颗底部状态灯（`🟢`/`🟡`/`🔴`），一眼知道当前模型够不够用、该省油还是升档 | 纯文本 · 不接 API |
 | [**xiaoling-library**（小绫图书管理员）](https://github.com/elpsycongroo4869-boop/xiaoling-library) | 15 大生活与专业书架的隐形 AI 专家路由 Skill，问啥自动切内行视角、帮你避坑 | Pure Skill · 零依赖 |
 
