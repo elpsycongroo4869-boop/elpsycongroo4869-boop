@@ -42,4 +42,5 @@
 | 项目 | 干嘛用的 | 技术栈 |
 |---|---|---|
 | [**ashare-simulator**（致富模拟器）](https://github.com/elpsycongroo4869-boop/ashare-simulator) | 免费离线 A 股 K 线复盘与模拟炒股训练器，历史回放、止盈止损，解压即用不连真实账户 | ⭐ 8 Stars · Windows 便携 |
+| [**zhifu-simulator-2**（致富模拟器2）](https://github.com/elpsycongroo4869-boop/zhifu-simulator-2) | 波普漫画风 10x 满仓闯关 A 股小游戏（初版试玩原型），双盲 50 只真实日 K + 音画演出 + 9:16 战报海报，[在线直玩](https://elpsycongroo4869-boop.github.io/zhifu-simulator-2/) | 纯离线单文件 · Web |
 | [**VoicePause**（开麦自动暂停音乐）](https://github.com/elpsycongroo4869-boop/VoicePause) | 边听歌边用 ChatGPT / Gemini / Codex 语音输入时，开麦自动暂停音乐，说完无缝续播 | Rust · Windows |
