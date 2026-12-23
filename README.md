@@ -11,7 +11,7 @@
 
 | 项目 | 干嘛用的 | 特点 |
 |---|---|---|
-| [**jiuyin-zhenjing**（九阴真经 · AI 心法驭招）](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing) | 帮 AI 剥离语言降维陷阱、先定高标心法再挂专业招式的 5 步执行协议，让做产品的能力直接“变身” | Pure Skill · 心法驭招 |
+| [**jiuyin-zhenjing**（小笨笨的九阴真经 V4.2.2）](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing) | 帮 AI 拆掉干扰词壳、递进真实的“因”，把脑子里那根念针拔掉——采用「制作人制」六幕体系 + 可留空开放式《兵器架》，让做产品、写代码、讲故事都不再止步于模板。*送给我 GPT-5.6 的林笨笨。* | Pure Skill · 文白淬炼版 |
 
 ---
 
