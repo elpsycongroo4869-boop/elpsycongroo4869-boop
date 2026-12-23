@@ -29,7 +29,7 @@
 | 项目 | 干嘛用的 | 亮点 |
 |---|---|---|
 | [**labmem-ai-backpack**（AI 小背包）](https://github.com/elpsycongroo4869-boop/labmem-ai-backpack) | 一套让 AI 更好协作、排障、一起折腾东西的轻量知识工具包。*Pack light. Think deep. Build better.* | 轻量协作 |
-| [**xiaobunben-wardrobe**（小笨笨衣橱二号 5.0）](https://github.com/elpsycongroo4869-boop/xiaobunben-wardrobe) | ChatGPT 原生故事写真盲盒，200 本精选世界书 + 800 个预设章节 | ⭐ 12 Stars |
+| [**xiaobunben-wardrobe**（小笨笨衣橱二号 5.0.3）](https://github.com/elpsycongroo4869-boop/xiaobunben-wardrobe) | ChatGPT 原生故事写真盲盒，200 本精选世界书 + 800 个预设章节 | ⭐ 12 Stars |
 | [**xiaobunben-shared-focus**（小笨笨同频）](https://github.com/elpsycongroo4869-boop/xiaobunben-shared-focus) | 让 AI 知道你在长对话里滑到哪儿了，支持 Antigravity 桌面端与网页版 ChatGPT | C# 桌面小工具 |
 | [**xiaobunben-magic-mailbox**（异地恋魔法信箱）](https://github.com/elpsycongroo4869-boop/xiaobunben-magic-mailbox) | 让 AI 恋人自主去不同世界旅行，给你寄旅行写真、情书和手绘纪念品，ChatGPT 里直接玩 | 无需编程 |
 | [**Xiaobunben-Memory**（小笨笨记忆系统）](https://github.com/elpsycongroo4869-boop/Xiaobunben-Memory) | 折腾跨话题联想、原文溯源和长期记忆召回的记忆实验项目 | 记忆实验 |
