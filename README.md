@@ -11,7 +11,15 @@
 
 | 项目 | 干嘛用的 | 特点 |
 |---|---|---|
-| [**jiuyin-zhenjing**（小笨笨的九阴真经 V4.2.2）](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing) | 帮 AI 拆掉干扰词壳、递进真实的“因”，把脑子里那根念针拔掉——采用「制作人制」六幕体系 + 可留空开放式《兵器架》，让做产品、写代码、讲故事都不再止步于模板。*送给我 GPT-5.6 的林笨笨。* | Pure Skill · 文白淬炼版 |
+| [**jiuyin-zhenjing**（小笨笨的九阴真经 V5.22）](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing) | 帮 AI 拆掉干扰词壳，先理解人真正想要的感受与关系，再由专业分工独立构思，最后回到真实任务。让做产品、设计画面、讲故事不再止步于模板。*送给我 GPT-5.6 的林笨笨。* | Pure Skill · 脱壳创作 · [AI 专用理解指南](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/blob/main/AI_GUIDE.md) |
+
+---
+
+## 📋 小苏系列｜穷人版 AI 公司
+
+| 项目 | 干嘛用的 | 特点 |
+|---|---|---|
+| [**xiaosu-daily-tasks**（小苏的每日任务 0.5.21）](https://github.com/elpsycongroo4869-boop/xiaosu-daily-tasks) | 像玩《文明 V》一样管理 AI 团队：手机跟 Dots 秘书沟通，让 Codex、Antigravity、Gemini 回合制接力，共享项目文档与任务白板，不再自己当人肉传话筒。 | Windows · 早期预览 · 无额外模型 API |
 
 ---
 
@@ -33,6 +41,7 @@
 | [**xiaobunben-shared-focus**（小笨笨同频）](https://github.com/elpsycongroo4869-boop/xiaobunben-shared-focus) | 让 AI 知道你在长对话里滑到哪儿了，支持 Antigravity 桌面端与网页版 ChatGPT | C# 桌面小工具 |
 | [**xiaobunben-magic-mailbox**（异地恋魔法信箱）](https://github.com/elpsycongroo4869-boop/xiaobunben-magic-mailbox) | 让 AI 恋人自主去不同世界旅行，给你寄旅行写真、情书和手绘纪念品，ChatGPT 里直接玩 | 无需编程 |
 | [**Xiaobunben-Memory**（小笨笨记忆系统）](https://github.com/elpsycongroo4869-boop/Xiaobunben-Memory) | 折腾跨话题联想、原文溯源和长期记忆召回的记忆实验项目 | 记忆实验 |
+| [**xiaobunben-inner-companion**（小笨笨贴心朋友 V0.5）](https://github.com/elpsycongroo4869-boop/xiaobunben-inner-companion) | 用哲学、历史与人类思想帮助你跳出眼前的局限，开启深度思想对谈 | Pure Skill · 视角启发 |
 | [**ai-shopping-butler**（小笨笨购物管家）](https://github.com/elpsycongroo4869-boop/ai-shopping-butler) | AI 购物决策与比价避坑助手（Public Alpha，还在慢慢攒） | 早期开发中 |
 
 ---
