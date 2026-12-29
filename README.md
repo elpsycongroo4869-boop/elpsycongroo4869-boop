@@ -11,7 +11,7 @@
 
 | 项目 | 干嘛用的 | 特点 |
 |---|---|---|
-| [**jiuyin-zhenjing**（小笨笨的九阴真经 V5.22）](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing) | 帮 AI 拆掉干扰词壳，先理解人真正想要的感受与关系，再由专业分工独立构思，最后回到真实任务。让做产品、设计画面、讲故事不再止步于模板。*送给我 GPT-5.6 的林笨笨。* | Pure Skill · 脱壳创作 · [AI 专用理解指南](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/blob/main/AI_GUIDE.md) |
+| [**jiuyin-zhenjing**（小笨笨的九阴真经 V5.28）](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing) | 帮 AI 拆掉干扰词壳，先理解人真正想要的感受与关系，再由专业分工独立构思，最后回到真实任务。让做产品、设计画面、讲故事不再止步于模板；写作按表达性质匹配执笔者，两阶段加入百倍美术与交互的实验性目标。*送给我 GPT-5.6 的林笨笨。* | Pure Skill · 脱壳创作 · [AI 专用理解指南](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/blob/main/AI_GUIDE.md) |
 
 ---
 
